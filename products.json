@@ -1,0 +1,24 @@
+{
+  "products": [
+    {
+      "name": "Sony WH-1000XM5",
+      "url": "https://www.amazon.co.jp/dp/B09XRYG9VR",
+      "source": "amazon",
+      "css_selector": ""
+    },
+    {
+      "name": "Apple AirPods Pro",
+      "url": "https://www.amazon.co.jp/dp/B0BDHWDR12",
+      "source": "amazon",
+      "css_selector": ""
+    },
+    {
+      "name": "Anker USB-C Hub",
+      "url": "https://item.rakuten.co.jp/ankerdirect/a8383/",
+      "source": "rakuten",
+      "css_selector": ""
+    }
+  ],
+  "output_dir": "output",
+  "delay_seconds": [2.0, 5.0]
+}
